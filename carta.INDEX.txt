@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Feliz Dia das Mães</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7ff;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      background: white;
+      max-width: 700px;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+      line-height: 1.6;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2b4eff;
+    }
+
+    p {
+      white-space: pre-line;
+      color: #333;
+      font-size: 16px;
+    }
+
+    .assinatura {
+      margin-top: 20px;
+      font-weight: bold;
+    }
+
+    .emoji {
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Feliz Dia das Mães 💙</h1>
+
+    <p>
+Mamãe,
+
+Hoje é o teu dia. 💙
+
+Eu ainda sou pequenininho, tenho 10 meses, mas já sinto todo o teu amor em cada detalhe do meu dia. É você quem passa o dia comigo em casa, quem cuida de mim, brinca, me dá colo, me acalma quando eu choro e faz tudo com muito carinho.
+
+Eu ainda não sei falar, mas do meu jeito eu mostro tudo o que sinto: quando sorrio ao te ver, quando procuro teu colo e quando fico calminho só por estar perto de você.
+
+O papai me disse uma coisa muito bonita sobre você: que ele te vê como a melhor mãe que eu poderia ter. E eu também sinto isso, mesmo sem saber explicar direito. Eu sei que você me ama muito, e isso me deixa seguro e feliz todos os dias.
+
+E ele também disse que, se você fosse a mãe dele, ele seria muito feliz. Eu não entendo tudo ainda, mas sei que você é muito especial pra nossa família.
+
+E agora eu quero te dizer do meu jeitinho:
+
+“Mamãe,
+eu ainda sou pequenininho, mas já sei reconhecer o teu colo, a tua voz e o teu amor. Obrigado por cada dia comigo, por cada brincadeira, por cada cuidado e por nunca me deixar sozinho. Mesmo quando eu choro ou não sei explicar o que sinto, você está sempre aqui por mim. Eu ainda não consigo falar tudo, mas se pudesse, diria que tenho a melhor mamãe do mundo. Eu te amo muito, muito mesmo.”
+— Xavier 💙
+
+Obrigado por cuidar tão bem de mim todos os dias.
+
+Feliz Dia das Mães, mamãe. 🌷
+    </p>
+
+    <div class="assinatura">
+      Com muito amor,<br>
+      Xavier (e o papai também 💙)
+    </div>
+  </div>
+
+</body>
+</html>
